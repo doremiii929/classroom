@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-story-serif {
+  font-family: "Noto Serif TC", Georgia, serif;
+}
+
+.font-story-sans {
+  font-family: "Noto Sans TC", system-ui, sans-serif;
+}
+
+.font-story-num {
+  font-family: "Outfit", "Noto Sans TC", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Character & Stage Articulated Keyframes */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes breatheGentle {
+  0%, 100% { transform: scaleY(1) translateY(0px); }
+  50% { transform: scaleY(1.02) translateY(-1.5px); }
+}
+
+@keyframes blinkEyes {
+  0%, 46%, 50%, 96%, 100% { transform: scaleY(1); }
+  48%, 98% { transform: scaleY(0.1); }
+}
+
+@keyframes mouthTalk {
+  0%, 100% { transform: scaleY(0.35) scaleX(0.9); }
+  25% { transform: scaleY(1.2) scaleX(1.06); }
+  50% { transform: scaleY(0.55) scaleX(1); }
+  75% { transform: scaleY(1.3) scaleX(0.95); }
+}
+
+@keyframes headLookAround {
+  0%, 100% { transform: rotate(0deg) translateX(0px); }
+  25% { transform: rotate(-10deg) translateX(-5px); }
+  75% { transform: rotate(10deg) translateX(5px); }
+}
+
+@keyframes paceSide {
+  0%, 100% { transform: translateX(0px) translateY(0px); }
+  25% { transform: translateX(-10px) translateY(-2px); }
+  75% { transform: translateX(10px) translateY(-2px); }
+}
+
+@keyframes crouchBob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(4px); }
+}
+
+@keyframes crySob {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(3px) rotate(-1.5deg); }
+  50% { transform: translateY(0px) rotate(1.5deg); }
+  75% { transform: translateY(3px) rotate(-1deg); }
+}
+
+@keyframes drinkTilt {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(-14deg) translateY(-2px); }
+}
+
+@keyframes jumpReach {
+  0%, 100% { transform: translateY(0px); }
+  45% { transform: translateY(-14px); }
+  75% { transform: translateY(-4px); }
+}
+
+@keyframes determinedPump {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  45% { transform: translateY(-5px) scale(1.02); }
+}
+
+@keyframes headNod {
+  0%, 100% { transform: rotate(0deg); }
+  40% { transform: rotate(9deg); }
+  70% { transform: rotate(-4deg); }
+}
+
+@keyframes headShake {
+  0%, 100% { transform: translateX(0px) rotate(0deg); }
+  25% { transform: translateX(-5px) rotate(-5deg); }
+  75% { transform: translateX(5px) rotate(5deg); }
+}
+
+@keyframes armWaveLeft {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-34deg); }
+}
+
+@keyframes armWaveRight {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(34deg); }
+}
+
+@keyframes armReachRight {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(12deg); }
+}
+
+@keyframes armFanWave {
+  0%, 100% { transform: rotate(-34deg); }
+  50% { transform: rotate(38deg); }
+}
+
+@keyframes strideLegA {
+  0%, 100% { transform: rotate(-22deg); }
+  50% { transform: rotate(22deg); }
+}
+
+@keyframes strideLegB {
+  0%, 100% { transform: rotate(22deg); }
+  50% { transform: rotate(-22deg); }
+}
+
+@keyframes fallTumble {
+  0% { transform: translateY(-28px) rotate(-10deg); }
+  50% { transform: translateY(16px) rotate(10deg); }
+  100% { transform: translateY(-28px) rotate(-10deg); }
+}
+
+@keyframes rabbitHop {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  40% { transform: translateY(-13px) rotate(-5deg); }
+  75% { transform: translateY(-3px) rotate(3deg); }
+}
+
+@keyframes rabbitEarTwitch {
+  0%, 70%, 100% { transform: rotate(0deg); }
+  80% { transform: rotate(-14deg); }
+  90% { transform: rotate(9deg); }
+}
+
+@keyframes rabbitLegRunA {
+  0%, 100% { transform: rotate(-24deg); }
+  50% { transform: rotate(26deg); }
+}
+
+@keyframes rabbitLegRunB {
+  0%, 100% { transform: rotate(26deg); }
+  50% { transform: rotate(-24deg); }
+}
+
+@keyframes knobTwist {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-38deg) scale(1.15); }
+  75% { transform: rotate(38deg) scale(1.15); }
+}
+
+@keyframes doorTremble {
+  0%, 100% { transform: translateX(0px); }
+  20% { transform: translateX(-3px) rotate(-1.5deg); }
+  40% { transform: translateX(3px) rotate(1.5deg); }
+  60% { transform: translateX(-2px); }
+  80% { transform: translateX(2px); }
+}
+
+@keyframes tableBounce {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(1.2deg); }
+}
+
+@keyframes tablePanic {
+  0%, 100% { transform: translateX(0px) rotate(0deg); }
+  25% { transform: translateX(-3px) rotate(-1.8deg); }
+  75% { transform: translateX(3px) rotate(1.8deg); }
+}
+
+@keyframes teardropFall {
+  0% { transform: translateY(0px) scale(0.8); opacity: 0.95; }
+  80% { transform: translateY(34px) scale(1.05); opacity: 0.85; }
+  100% { transform: translateY(44px) scale(1.1); opacity: 0; }
+}
+
+@keyframes sparklePulse {
+  0%, 100% { transform: scale(0.8) rotate(0deg); opacity: 0.45; }
+  50% { transform: scale(1.28) rotate(20deg); opacity: 1; }
+}
+
+@keyframes tunnelSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.06); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes windGust {
+  0% { transform: translateX(0px) scaleX(0.7); opacity: 0; }
+  40% { opacity: 0.9; }
+  100% { transform: translateX(-42px) scaleX(1.2); opacity: 0; }
+}
+
+@keyframes skipBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-11px); }
+}
+
+.anim-float-slow { animation: floatSlow 3.4s ease-in-out infinite; }
+.anim-breathe { animation: breatheGentle 3.0s ease-in-out infinite; transform-origin: bottom center; }
+.anim-blink { animation: blinkEyes 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.anim-talk { animation: mouthTalk 0.32s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.anim-head-look { animation: headLookAround 2.0s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-pace-side { animation: paceSide 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-crouch-bob { animation: crouchBob 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-cry-sob { animation: crySob 0.95s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-drink-tilt { animation: drinkTilt 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-jump-reach { animation: jumpReach 1.05s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-determined-pump { animation: determinedPump 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-head-nod { animation: headNod 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-head-shake { animation: headShake 0.42s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-arm-wave-l { animation: armWaveLeft 0.85s ease-in-out infinite; transform-box: fill-box; transform-origin: top right; }
+.anim-arm-wave-r { animation: armWaveRight 0.85s ease-in-out infinite; transform-box: fill-box; transform-origin: top left; }
+.anim-arm-reach-r { animation: armReachRight 0.7s ease-in-out infinite; transform-box: fill-box; transform-origin: top left; }
+.anim-arm-fan { animation: armFanWave 0.38s ease-in-out infinite; transform-box: fill-box; transform-origin: top left; }
+.anim-stride-a { animation: strideLegA 0.55s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+.anim-stride-b { animation: strideLegB 0.55s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+.anim-fall { animation: fallTumble 3.0s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.anim-rabbit-hop { animation: rabbitHop 0.65s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-rabbit-ear { animation: rabbitEarTwitch 1.9s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-rabbit-leg-a { animation: rabbitLegRunA 0.35s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+.anim-rabbit-leg-b { animation: rabbitLegRunB 0.35s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+.anim-knob-twist { animation: knobTwist 0.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.anim-door-tremble { animation: doorTremble 0.32s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-table-bounce { animation: tableBounce 2.0s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-table-panic { animation: tablePanic 0.35s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.anim-tear { animation: teardropFall 1.05s ease-in infinite; transform-box: fill-box; }
+.anim-sparkle { animation: sparklePulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.anim-tunnel-spin { animation: tunnelSpin 18s linear infinite; transform-box: fill-box; transform-origin: center; }
+.anim-wind { animation: windGust 0.75s ease-out infinite; transform-box: fill-box; }
+.anim-skip { animation: skipBounce 0.65s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="anim-"] {
+    animation: none !important;
+  }
+}
